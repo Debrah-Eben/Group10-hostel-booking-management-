@@ -44,9 +44,9 @@ Later (out of scope for now): <ideas we have parked>
 
 |Ebenezer Debrah Junior      | Debrah-Eben   | Project manager  |
 
-|Ofori Emmanuel      | @ Ofori Emmanuel     | Lead developer   |
+|     | @     | Lead developer   |
 
-|    KINGSLEY MENSAH ABALO  | @   kinnymenz10-ui!   | Tester           |
+|     | @     | Tester           |
 
 |      | @      | Documentation lead |
 
